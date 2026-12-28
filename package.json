@@ -1,0 +1,1 @@
+{"name":"faydara-institut","version":"1.0.0","private":true,"scripts":{"build":"node build.js","build:local":"node --env-file=.env build.js"}}
